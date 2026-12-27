@@ -1,0 +1,17 @@
+# Raw & legacy data files
+student_exam_performance.csv
+student_exam_performance_mahasiswa_clean_9091.csv
+notebook_tubes_statistika_industri_kelompok5_(1).py
+
+# Word report & lock files
+*.docx
+~$*.docx
+
+# Python / Jupyter / OS
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+Thumbs.db
